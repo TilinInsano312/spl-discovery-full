@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "variamos-project/v1",
+  "status": "ready",
+  "project": {
+    "id": "community-board-full",
+    "name": "Community Board (full)",
+    "description": "Minimal static product line used to test VariaMos repository discovery."
+  },
+  "artifacts": [
+    { "id": "community-board-full.shell", "label": "Shell", "kind": "html-fragment", "version": "1.0.0",
+      "source": { "path": "artifacts/shell.html" }, "requiresCapabilities": ["static-http"] },
+    { "id": "community-board-full.news", "label": "News", "kind": "html-fragment", "version": "1.0.0",
+      "source": { "path": "artifacts/news.html" }, "dependsOn": ["community-board-full.shell"], "requiresCapabilities": ["static-http"] },
+    { "id": "community-board-full.contact", "label": "Contact", "kind": "html-fragment", "version": "1.0.0",
+      "source": { "path": "artifacts/contact.html" }, "dependsOn": ["community-board-full.shell"], "requiresCapabilities": ["static-http"] }
+  ],
+  "profiles": [
+    { "id": "community-board-full.basic", "name": "Basic site", "builderAdapter": "static-site-v1", "testAdapter": "html-validation-v1",
+      "artifactIds": ["community-board-full.shell", "community-board-full.news"], "requiredTargetCapabilities": ["docker", "static-http", "single-container"] },
+    { "id": "community-board-full.complete", "name": "Complete site", "builderAdapter": "static-site-v1", "testAdapter": "html-validation-v1",
+      "artifactIds": ["community-board-full.shell", "community-board-full.news", "community-board-full.contact"], "requiredTargetCapabilities": ["docker", "static-http", "single-container"] }
+  ]
+}

@@ -1,0 +1,11 @@
+stages: [build]
+package:
+  stage: build
+  script:
+    - mkdir -p dist && cat artifacts/*.html > dist/site.html
+  parallel:
+    matrix:
+      - LANGUAGE: [en, es]
+  artifacts:
+    paths:
+      - artifacts/contact.html
