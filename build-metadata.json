@@ -1,12 +1,12 @@
 {
-  "manifestId": "manifest.b9c97f7b-435d-40f7-bfc5-7e23515adc64.configuration.26876729-4248-4340-a350-80f391bb5156.ce2fb6f1b3e0b82f",
+  "manifestId": "manifest.b9c97f7b-435d-40f7-bfc5-7e23515adc64.configuration.26876729-4248-4340-a350-80f391bb5156.f9c528059b1dfd81",
   "productId": "b9c97f7b-435d-40f7-bfc5-7e23515adc64",
   "artifactCount": 1,
   "artifacts": [
     {
-      "id": "community-board-full.shell",
-      "digest": "sha256:0814e529b93b254fde4e55641e21884c51dfa1a092701aa56c91acaef3f3222c",
-      "bytes": 98,
+      "id": "clinica-vida-sana.base",
+      "digest": "sha256:6d01adc01faf03a82b37ff3e7ebae0f1d76dd15f76c8957ca43b3465b33bd4c6",
+      "bytes": 2566,
       "provider": "git"
     }
   ]

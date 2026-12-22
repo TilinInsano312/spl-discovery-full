@@ -1,9 +1,9 @@
 {
   "schemaVersion": "variamos-release/v1",
-  "manifestId": "manifest.b9c97f7b-435d-40f7-bfc5-7e23515adc64.configuration.26876729-4248-4340-a350-80f391bb5156.ce2fb6f1b3e0b82f",
-  "manifestDigest": "sha256:2c7f0fcee1fcff0768c528d5bef9b3f1c8d70aaaf72ec5489599766259f65f09",
-  "outputDigest": "sha256:4af2a3179bf9bf2eaff34209a402af1c22c9bf3c55eb3d0815c6f824ec09de13",
-  "buildId": "build-b562da7905f587c1549affb6",
-  "executionId": "deploy-30a16120-4b70-4b8b-adc0-64d228abc2d7",
+  "manifestId": "manifest.b9c97f7b-435d-40f7-bfc5-7e23515adc64.configuration.26876729-4248-4340-a350-80f391bb5156.f9c528059b1dfd81",
+  "manifestDigest": "sha256:f911f8e65ba3f04fc373f3af62e4e914c3173613be0b143d8629c731c32c74b1",
+  "outputDigest": "sha256:2794ad13daadafe9b7808bb098071727b665960e92ca11ae1adda1dae8416b81",
+  "buildId": "build-3344923a7e39996a8851a35e",
+  "executionId": "deploy-1172c4a9-391f-4b6f-85c6-b48c9e33bcd5",
   "builderAdapter": "static-site-v1"
 }
